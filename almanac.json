@@ -223,5 +223,20 @@
         "releaseDate": "2026-12-18T15:36:03.170034Z"
       }
     ]
+  },
+  {
+    "id": "Torrent9SourcePlugin",
+    "name": "Torrent9",
+    "description": "General torrent source (movies, series, books, music, software). Mirror of Warez-Torrent and Cpasbien.",
+    "type": "Sources",
+    "latestVersion": "1.0.0",
+    "versions": [
+      {
+        "version": "1.0.0",
+        "minServerVersion": "1.7.0",
+        "deprecated": false,
+        "releaseDate": "2026-12-26T18:13:48.431073Z"
+      }
+    ]
   }
 ]
