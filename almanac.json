@@ -73,8 +73,14 @@
     "name": "Wawacity",
     "description": "General source for various content via direct download using Wawacity.",
     "type": "Sources",
-    "latestVersion": "1.4.1",
+    "latestVersion": "1.4.2",
     "versions": [
+      {
+        "version": "1.4.2",
+        "minServerVersion": "1.10.0",
+        "deprecated": false,
+        "releaseDate": "2026-12-26T23:07:52.574079Z"
+      },
       {
         "version": "1.4.1",
         "minServerVersion": "1.10.0",
