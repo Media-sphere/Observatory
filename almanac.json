@@ -4,8 +4,14 @@
     "name": "AllDebrid",
     "description": "AllDebrid supports torrents, direct downloads, and protected links.",
     "type": "Debriders",
-    "latestVersion": "1.3.1",
+    "latestVersion": "1.3.2",
     "versions": [
+      {
+        "version": "1.3.2",
+        "minServerVersion": "1.7.0",
+        "deprecated": false,
+        "releaseDate": "2026-12-26T13:55:37.327491Z"
+      },
       {
         "version": "1.3.1",
         "minServerVersion": "1.7.0",
